@@ -1,0 +1,19 @@
+[font]
+size = 14.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font Propo"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font Propo"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font Propo"
+style = "Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font Propo"
+style = "Bold Italic"
+

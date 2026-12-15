@@ -29,6 +29,8 @@ end
 keymap("", "<C-c>", "<Esc><Esc><Esc>", base_opts()) -- Remap CT
 keymap("n", "<Esc>", cmd("nohlsearch"), base_opts("switch off highlight from last search"))
 keymap("n", "<C-c>", cmd("nohlsearch"), base_opts("switch off highlight from last search"))
+keymap("n", "<C-s>", cmd("w"), base_opts("save buffer"))
+keymap("n", "<C-q>", cmd("q"), base_opts("quit nvim"))
 -- keymap("v", "<Esc>", "v", base_opts("Makes Control-c quit directly from Visual to Normal mode"))
 -- keymap("v", "<C-c>", "v", base_opts("Makes Control-c quit directly from Visual to Normal mode"))
 ---- Misc (end) ----
