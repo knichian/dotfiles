@@ -1,5 +1,6 @@
 
 ### ----- Loading Antidote -----
+zstyle ':omz:update' mode disabled
 source ${HOME}/.antidote/antidote.zsh && antidote load
 
 ### ----- User-Configuration -----
